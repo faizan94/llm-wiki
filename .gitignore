@@ -1,0 +1,24 @@
+# Obsidian workspace state (personal, not shared)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian local cache
+.obsidian/cache/
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor & IDE temp files
+*.tmp
+*.bak
+*~
+
+# Node modules (in case Obsidian plugins use npm)
+node_modules/
