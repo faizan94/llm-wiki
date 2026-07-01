@@ -1,5 +1,4 @@
 ---
-author: Faizan Khan
 ecosystem: "Vault Root"
 category: "Map of Content"
 importance: "Very Important"

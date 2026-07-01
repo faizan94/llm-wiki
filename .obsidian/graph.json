@@ -6,17 +6,60 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
-  "colorGroups": [],
-  "collapse-display": true,
+  "colorGroups": [
+    {
+      "query": "path:\"02 - Claude Ecosystem\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14578518
+      }
+    },
+    {
+      "query": "path:\"04 - OpenAI Ecosystem\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 7645852
+      }
+    },
+    {
+      "query": "path:\"03 - IDE Ecosystems\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 39167
+      }
+    },
+    {
+      "query": "path:\"01 - General LLM Concepts\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14975457
+      }
+    },
+    {
+      "query": "path:\"05 - GLM & Local Open-Weight\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4013373
+      }
+    },
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 6073814
+      }
+    }
+  ],
+  "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.1846232622585809,
+  "textFadeMultiplier": -2.2,
+  "nodeSizeMultiplier": 1.171875,
+  "lineSizeMultiplier": 0.916666666666667,
+  "collapse-forces": false,
+  "centerStrength": 0.328125,
+  "repelStrength": 15.5208333333333,
+  "linkStrength": 0.833333333333333,
+  "linkDistance": 324,
+  "scale": 0.09392927902846929,
   "close": true
 }
